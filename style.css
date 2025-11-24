@@ -1,0 +1,141 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+    background-color: #e6f2ff;
+}
+
+header {
+    background: #306998;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav {
+    background: #4B8BBE;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 16px;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+section {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border: 2px solid #306998;
+    border-radius: 8px;
+}
+
+h1 {
+    color: #306998;
+    text-align: center;
+}
+
+h2 {
+    color: #306998;
+    border-bottom: 1px solid #FFD43B;
+    padding-bottom: 5px;
+}
+
+.btn {
+    display: block;
+    background: #FFD43B;
+    color: #333;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin: 15px auto;
+    text-align: center;
+    width: 200px;
+}
+
+.beneficios {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.beneficio {
+    background: #f0f8ff;
+    padding: 15px;
+    border: 1px solid #4B8BBE;
+    border-radius: 5px;
+    flex: 1;
+    min-width: 200px;
+}
+
+form {
+    margin-top: 15px;
+}
+
+.form-group {
+    margin-bottom: 12px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background: #306998;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    display: block;
+    margin: 0 auto;
+}
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+ul {
+    margin-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+@media (max-width: 600px) {
+    .beneficios {
+        flex-direction: column;
+    }
+    
+    nav a {
+        display: block;
+        margin: 5px 0;
+    }
+}
